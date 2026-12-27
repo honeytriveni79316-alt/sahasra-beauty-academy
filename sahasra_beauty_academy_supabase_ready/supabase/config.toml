@@ -1,0 +1,2 @@
+[functions.sahasra-api]
+verify_jwt = false
