@@ -1,0 +1,18 @@
+{
+  "name": "sahasra-beauty-academy",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "start": "npm --workspace backend start",
+    "check": "npm --workspace backend run check",
+    "check-db": "npm --workspace backend run check-db",
+    "hash-password": "npm --workspace backend run hash-password",
+    "test": "node --test backend/test/*.test.mjs"
+  }
+}
