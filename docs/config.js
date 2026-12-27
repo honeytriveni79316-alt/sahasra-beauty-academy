@@ -1,4 +1,7 @@
-// Noncommercial design demonstration. No network API and no real orders.
-window.AUREA_API = "";
-window.SAHASRA_SUPABASE_KEY = "";
-window.SAHASRA_DEMO = true;
+const SUPABASE_PROJECT_URL = "https://vgxzorrgvxkcecccxapu.supabase.co";
+
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_XJ4o63ijtTyXlp4aILbQ7w_m7AfdewH";
+
+window.AUREA_API = SUPABASE_PROJECT_URL + "/functions/v1/sahasra-api";
+window.SAHASRA_SUPABASE_KEY = SUPABASE_PUBLISHABLE_KEY;
+window.SAHASRA_DEMO = false;
